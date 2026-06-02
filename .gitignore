@@ -1,3 +1,12 @@
-#ignore elasticsearch local data 
-esdata/
+# Ignore local environment variables (secrets/passwords)
 .env
+.env.local
+
+# Ignore temporary data or log folders if created locally
+*.log
+local-data/
+
+# Ignore system-specific files
+.DS_Store
+Thumbs.db
+.vscode/
