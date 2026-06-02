@@ -1,0 +1,3 @@
+#ignore elasticsearch local data 
+esdata/
+.env
